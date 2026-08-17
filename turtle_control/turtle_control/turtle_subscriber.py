@@ -1,6 +1,6 @@
 import rclpy
 from rclpy.node import Node
- from turtlesim.msg import Color
+from turtlesim.msg import Color
 #subscriber node
 
 class colorNode(Node): #inheretanc

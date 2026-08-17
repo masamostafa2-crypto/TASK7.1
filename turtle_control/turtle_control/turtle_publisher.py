@@ -35,7 +35,7 @@ class turtle_publisher(Node): #inheretance
         elif max(colors) == msg.g:
             self.get_logger().info(f"the dominant color is green")
             dom = 'green'
-    elif max(colors) == msg.b:
+        elif max(colors) == msg.b:
             self.get_logger().info(f"the dominant color is blue")
             dom = 'blue'
 
