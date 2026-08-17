@@ -24,8 +24,8 @@ setup(
     },
     entry_points={
         'console_scripts': [
-            'turtle_subscribe' = turtle_control.turtle_subscribe :main',
-              'turtle_publish' = turtle_control.turtle_publish :main'
+            'turtle_subscriber = turtle_control.turtle_subscriber :main',
+            'turtle_publisher = turtle_control.turtle_publisher :main'
         ],
     },
 )
