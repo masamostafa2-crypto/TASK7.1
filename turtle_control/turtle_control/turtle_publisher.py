@@ -40,7 +40,6 @@ class turtle_publisher(Node): #inheretance
     def publish_dom(self):
 
         colors = [self.current_r, self.current_g, self.current_b]
-        
         if max(colors) == self.current_r:
             self.get_logger().info(f"the dominant color is red")
             dom = 'red'
@@ -50,6 +49,9 @@ class turtle_publisher(Node): #inheretance
         elif max(colors) == self.current_b:
             self.get_logger().info(f"the dominant color is blue")
             dom = 'blue'
+        else:
+            self.get_logger().info("No color data received yet.")
+            return
 
       #i tried running the code , the color in the subscriber is correct , but it is wrong in the publisher
       # so i descoverd that the publisher itslef needs a subscribtion to acess the color topic first , then publish the dominante color m this is done by a color callback function
