@@ -15,6 +15,7 @@ class colorNode(Node): #inheretanc
     blue = msg.b # value of blue color
     green = msg.g # value of green color
     colors = [red,green,blue]
+    #determine the dominant color
     if max(colors) == red:
         self.get_logger().info(f"the dominant color is red")
         dom = 'red'
@@ -32,6 +33,6 @@ def main():
     node = colorNode() # create an object of the colorNode class
     rclpy.spin(node) # turn on the object
     node.destroy_node() # destroy the node when done
-    rclpy.shutdown() # shutdown the ROS2 communication
+    rclpy.shutdown() 
 if __name__ == '__main__':
     main()

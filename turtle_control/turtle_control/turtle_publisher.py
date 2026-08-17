@@ -29,7 +29,7 @@ class turtle_publisher(Node): #inheretance
         self.received_color = True
     def vel_callback(self, msg):
         self.get_logger().info(f"- Linear :  x:{msg.linear.x} - y: {msg.linear.y}, Angular z: {msg.angular.z}")
-    """def publish_position(self):
+    """def publish_position(self): #used it when i was trying to publish the position of the turtle when i was using a hard code
         if not self.received_color:
             self.get_logger().info("Waiting for color data...")
             return
@@ -38,7 +38,7 @@ class turtle_publisher(Node): #inheretance
         self.publisher_velocity.publish(msg) # publish the message
         self.get_logger().info(f'Publishing velocity - Linear: {msg.linear.x}, Angular: {msg.angular.z}')"""
     def publish_dom(self):
-
+        #determine the dominant color agin in the publisher node
         colors = [self.current_r, self.current_g, self.current_b]
         if max(colors) == self.current_r:
             self.get_logger().info(f"the dominant color is red")
