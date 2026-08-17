@@ -10,9 +10,10 @@ from std_msgs.msg import String
 class turtle_publisher(Node): #inheretance 
     def __init__(self):
         super().__init__('turtle_publisher') # take the function of initialization of the parent class
-        self.publisher_velocity= self.create_publisher(Twist , '/turtle1/cmd_vel', 10) # create a publisher to publish twist data
+        self.sub_velocity= self.create_subscription(Twist , '/turtle1/cmd_vel', self.vel_callback, 10) # create a publisher to publish twist data
         #createthe publish rate 
-        self.timer1 = self.create_timer(1.0, self.publish_position) # after each 1 second , go and call the function beside it
+        #turns out that after using the keyboard m i HAVE to subscribe to cmd_vel in order to print the actuall speeds .
+        #self.timer1 = self.create_timer(1.0, self.vel_callback) # after each 1 second , go and call the function beside it
         self.publisher_color = self.create_publisher(String , '/dominant_color', 10) # create a publisher to publish twist data
         #createthe publish rate 
         self.timer2 = self.create_timer(1.0, self.publish_dom) # after each 1 second , go and call the function beside it
@@ -26,16 +27,16 @@ class turtle_publisher(Node): #inheretance
         self.current_g = msg.g
         self.current_b = msg.b
         self.received_color = True
-    def publish_position(self):
+    def vel_callback(self, msg):
+        self.get_logger().info(f"- Linear :  x:{msg.linear.x} - y: {msg.linear.y}, Angular z: {msg.angular.z}")
+    """def publish_position(self):
         if not self.received_color:
             self.get_logger().info("Waiting for color data...")
             return
-        msg = Twist() # create a message of type twist
-        msg.linear.x = 4.0 # set the linear x value of the message to the distance
-        msg.angular.z = 4.0 # set the angular z value of the message to 0
+        msg= Twist() # create a message of type twist
 
         self.publisher_velocity.publish(msg) # publish the message
-        self.get_logger().info(f'Publishing velocity - Linear: {msg.linear.x}, Angular: {msg.angular.z}')
+        self.get_logger().info(f'Publishing velocity - Linear: {msg.linear.x}, Angular: {msg.angular.z}')"""
     def publish_dom(self):
 
         colors = [self.current_r, self.current_g, self.current_b]
