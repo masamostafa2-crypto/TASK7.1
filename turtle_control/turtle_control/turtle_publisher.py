@@ -16,7 +16,20 @@ class turtle_publisher(Node): #inheretance
         self.publisher_color = self.create_publisher(String , '/dominant_color', 10) # create a publisher to publish twist data
         #createthe publish rate 
         self.timer2 = self.create_timer(1.0, self.publish_dom) # after each 1 second , go and call the function beside it
+        self.current_r = 0
+        self.current_g = 0
+        self.current_b = 0
+        self.received_color = False
+        self.subscription = self.create_subscription(Color, '/turtle1/color_sensor', self.color_callback, 10)
+    def color_callback(self, msg):
+        self.current_r = msg.r
+        self.current_g = msg.g
+        self.current_b = msg.b
+        self.received_color = True
     def publish_position(self):
+        if not self.received_color:
+            self.get_logger().info("Waiting for color data...")
+            return
         msg = Twist() # create a message of type twist
         msg.linear.x = 4.0 # set the linear x value of the message to the distance
         msg.angular.z = 4.0 # set the angular z value of the message to 0
@@ -24,7 +37,7 @@ class turtle_publisher(Node): #inheretance
         self.publisher_velocity.publish(msg) # publish the message
         self.get_logger().info(f'Publishing velocity - Linear: {msg.linear.x}, Angular: {msg.angular.z}')
     def publish_dom(self):
-        
+
         colors = [self.current_r, self.current_g, self.current_b]
         
         if max(colors) == self.current_r:
@@ -37,7 +50,9 @@ class turtle_publisher(Node): #inheretance
             self.get_logger().info(f"the dominant color is blue")
             dom = 'blue'
 
-        # 5. Pack your text into a String message object before publishing
+      #i tried running the code , the color in the subscriber is correct , but it is wrong in the publisher
+      # so i descoverd that the publisher itslef needs a subscribtion to acess the color topic first , then publish the dominante color m this is done by a color callback function
+
         string_msg = String()
         string_msg.data = dom
         
