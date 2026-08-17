@@ -1,6 +1,6 @@
 from setuptools import find_packages, setup
 
-package_name = 'turtle-control'
+package_name = 'turtle_control'
 
 setup(
     name=package_name,
@@ -24,6 +24,8 @@ setup(
     },
     entry_points={
         'console_scripts': [
+            'turtle_subscribe' = turtle_control.turtle_subscribe :main',
+              'turtle_publish' = turtle_control.turtle_publish :main'
         ],
     },
 )

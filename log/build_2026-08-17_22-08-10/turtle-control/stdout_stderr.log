@@ -1,0 +1,30 @@
+running egg_info
+creating ../build/turtle-control/turtle_control.egg-info
+writing ../build/turtle-control/turtle_control.egg-info/PKG-INFO
+writing dependency_links to ../build/turtle-control/turtle_control.egg-info/dependency_links.txt
+writing requirements to ../build/turtle-control/turtle_control.egg-info/requires.txt
+writing top-level names to ../build/turtle-control/turtle_control.egg-info/top_level.txt
+writing manifest file '../build/turtle-control/turtle_control.egg-info/SOURCES.txt'
+reading manifest file '../build/turtle-control/turtle_control.egg-info/SOURCES.txt'
+writing manifest file '../build/turtle-control/turtle_control.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/masa/turtlesim/src/build/turtle-control/build
+creating /home/masa/turtlesim/src/build/turtle-control/build/lib
+creating /home/masa/turtlesim/src/build/turtle-control/build/lib/turtle-control
+copying turtle-control/__init__.py -> /home/masa/turtlesim/src/build/turtle-control/build/lib/turtle-control
+running install
+running install_lib
+creating /home/masa/turtlesim/src/install/turtle-control/lib/python3.12/site-packages/turtle-control
+copying /home/masa/turtlesim/src/build/turtle-control/build/lib/turtle-control/__init__.py -> /home/masa/turtlesim/src/install/turtle-control/lib/python3.12/site-packages/turtle-control
+byte-compiling /home/masa/turtlesim/src/install/turtle-control/lib/python3.12/site-packages/turtle-control/__init__.py to __init__.cpython-312.pyc
+running install_data
+creating /home/masa/turtlesim/src/install/turtle-control/share/ament_index
+creating /home/masa/turtlesim/src/install/turtle-control/share/ament_index/resource_index
+creating /home/masa/turtlesim/src/install/turtle-control/share/ament_index/resource_index/packages
+copying resource/turtle-control -> /home/masa/turtlesim/src/install/turtle-control/share/ament_index/resource_index/packages
+copying package.xml -> /home/masa/turtlesim/src/install/turtle-control/share/turtle-control
+running install_egg_info
+Copying ../build/turtle-control/turtle_control.egg-info to /home/masa/turtlesim/src/install/turtle-control/lib/python3.12/site-packages/turtle_control-0.0.0-py3.12.egg-info
+running install_scripts
+writing list of installed files to '/home/masa/turtlesim/src/build/turtle-control/install.log'

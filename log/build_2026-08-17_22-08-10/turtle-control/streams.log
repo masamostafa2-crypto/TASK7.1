@@ -1,0 +1,32 @@
+[0.921s] Invoking command in '/home/masa/turtlesim/src/turtle-control': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/masa/turtlesim/src/build/turtle-control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/masa/turtlesim/src/install/turtle-control/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/turtle-control build --build-base /home/masa/turtlesim/src/build/turtle-control/build install --record /home/masa/turtlesim/src/build/turtle-control/install.log --install-scripts $base/lib/turtle-control --single-version-externally-managed install_data
+[1.149s] running egg_info
+[1.150s] creating ../build/turtle-control/turtle_control.egg-info
+[1.166s] writing ../build/turtle-control/turtle_control.egg-info/PKG-INFO
+[1.166s] writing dependency_links to ../build/turtle-control/turtle_control.egg-info/dependency_links.txt
+[1.166s] writing requirements to ../build/turtle-control/turtle_control.egg-info/requires.txt
+[1.166s] writing top-level names to ../build/turtle-control/turtle_control.egg-info/top_level.txt
+[1.166s] writing manifest file '../build/turtle-control/turtle_control.egg-info/SOURCES.txt'
+[1.199s] reading manifest file '../build/turtle-control/turtle_control.egg-info/SOURCES.txt'
+[1.199s] writing manifest file '../build/turtle-control/turtle_control.egg-info/SOURCES.txt'
+[1.200s] running build
+[1.200s] running build_py
+[1.200s] creating /home/masa/turtlesim/src/build/turtle-control/build
+[1.200s] creating /home/masa/turtlesim/src/build/turtle-control/build/lib
+[1.200s] creating /home/masa/turtlesim/src/build/turtle-control/build/lib/turtle-control
+[1.200s] copying turtle-control/__init__.py -> /home/masa/turtlesim/src/build/turtle-control/build/lib/turtle-control
+[1.200s] running install
+[1.207s] running install_lib
+[1.226s] creating /home/masa/turtlesim/src/install/turtle-control/lib/python3.12/site-packages/turtle-control
+[1.226s] copying /home/masa/turtlesim/src/build/turtle-control/build/lib/turtle-control/__init__.py -> /home/masa/turtlesim/src/install/turtle-control/lib/python3.12/site-packages/turtle-control
+[1.226s] byte-compiling /home/masa/turtlesim/src/install/turtle-control/lib/python3.12/site-packages/turtle-control/__init__.py to __init__.cpython-312.pyc
+[1.227s] running install_data
+[1.227s] creating /home/masa/turtlesim/src/install/turtle-control/share/ament_index
+[1.227s] creating /home/masa/turtlesim/src/install/turtle-control/share/ament_index/resource_index
+[1.227s] creating /home/masa/turtlesim/src/install/turtle-control/share/ament_index/resource_index/packages
+[1.227s] copying resource/turtle-control -> /home/masa/turtlesim/src/install/turtle-control/share/ament_index/resource_index/packages
+[1.228s] copying package.xml -> /home/masa/turtlesim/src/install/turtle-control/share/turtle-control
+[1.228s] running install_egg_info
+[1.247s] Copying ../build/turtle-control/turtle_control.egg-info to /home/masa/turtlesim/src/install/turtle-control/lib/python3.12/site-packages/turtle_control-0.0.0-py3.12.egg-info
+[1.248s] running install_scripts
+[1.364s] writing list of installed files to '/home/masa/turtlesim/src/build/turtle-control/install.log'
+[1.387s] Invoked command in '/home/masa/turtlesim/src/turtle-control' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/masa/turtlesim/src/build/turtle-control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/masa/turtlesim/src/install/turtle-control/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/turtle-control build --build-base /home/masa/turtlesim/src/build/turtle-control/build install --record /home/masa/turtlesim/src/build/turtle-control/install.log --install-scripts $base/lib/turtle-control --single-version-externally-managed install_data

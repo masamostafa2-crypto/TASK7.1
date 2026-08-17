@@ -1,0 +1,6 @@
+source;share/turtle-control/hook/pythonpath.ps1
+source;share/turtle-control/hook/pythonpath.dsv
+source;share/turtle-control/hook/pythonpath.sh
+source;share/turtle-control/hook/ament_prefix_path.ps1
+source;share/turtle-control/hook/ament_prefix_path.dsv
+source;share/turtle-control/hook/ament_prefix_path.sh
